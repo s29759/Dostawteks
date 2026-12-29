@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---Own ignores---
+# CSV files
+data/raw/*.csv
+data/processed/*.csv
